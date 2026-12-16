@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零半径可包括距离为零的不同顶点，并未假设距离正定。",
+      "clause": "full-claim",
+      "conclusion": "球内求和给出 半径的四倍加尺度倒数的两倍。",
+      "definitions": "两出邻域恰有一个包含该点时计入距离，球用闭条件。",
+      "dependencies": "有限集筛选与实数求和实现质量，不要求最小正权重。",
+      "hypotheses": "权重非负、总和一，每个顶点至多 尺度的倒数。",
+      "nonvacuity": "均匀权重取 L 为非空顶点集大小即达到单点上限。",
+      "quantifiers": "给定任意有限锦标赛、正实尺度及受限权重后，中心和非负实半径均任意。",
+      "scope_and_credit": "Ai、Shi、Yuster 引理 2.1 的球估计。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ff8a031a66c475ee94fe494eaa562cb31c76fa479fc59e7d331dcf3638da7acd",
+  "repository": "lean4human/L4H-20261216-060503-69D7-RamseyLemmaTwoOne",
+  "reviewer_operation": "site-review-vhAr6qQiWtGGeqBqLE1zkrB3Itf5HJ6VMXxhqsxDVEo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 4 页引理 2.1 在第 5 页分别估计出邻居部分和余部。结论为球的总质量至多四倍半径加二除以 L。 需使用锦标赛方向和加权对称差，单靠概率质量至多一无法给出小半径界。",
+  "source_digest": "5cb81ef63020585736732b0cbc2415561aaf5b30931cbdee5fcadc817df0c16e",
+  "target_id": "proposition"
+}
