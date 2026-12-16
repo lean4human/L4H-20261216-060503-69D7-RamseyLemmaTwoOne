@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0e2ae8870b137c95290caf23a2283094ac07d18de24d10a5f11bdd2bcf00e690",
-      "source": {
-        "revision": "17b735d6a0e34579a3e0e6f0f4343c0ece0a8981",
-        "path": "README.md",
-        "sha256": "5cb81ef63020585736732b0cbc2415561aaf5b30931cbdee5fcadc817df0c16e",
-        "authors": [
-          "Jiangdong Ai",
-          "Yongtang Shi",
-          "Raphael Yuster"
-        ],
-        "locator": "Section 2.1, Lemma 2.1",
-        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "Suppose the vertex weights of a tournament sum to one and are at most $1/L$ for some $L>0$. In the weighted symmetric-difference distance between out-neighborhoods, every ball with nonnegative radius $\\rho$ has weight at most $4\\rho+2/L$.",
@@ -37,7 +23,45 @@
           "title": "锦标赛出邻域距离下球的权重",
           "value": "此估计统一限制任一顶点附近的权重。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The finite indexing retains zero-size families when the source permits them. Explicit positivity and size hypotheses apply where required by the source.",
+        "correspondence": {
+          "conclusion": "Suppose the vertex weights of a tournament sum to one and are at most $1/L$ for some $L>0$. In the weighted symmetric-difference distance between out-neighborhoods, every ball with nonnegative radius $\\rho$ has weight at most $4\\rho+2/L$.",
+          "correspondence": "The closed declaration at the cited Lean fragment binds each finite domain and then states the displayed conclusion. Finite sums give the weights of sets, and neighborhood predicates are computed from the tournament relation.",
+          "definitions": "Finite sums give the weights of sets, and neighborhood predicates are computed from the tournament relation.",
+          "hypotheses": "Vertex sets are finite, and weights and capacities are real-valued. The ordered tournament, capacity, and candidate conditions are those stated at the cited locator.",
+          "reviewer": "site-review-vhAr6qQiWtGGeqBqLE1zkrB3Itf5HJ6VMXxhqsxDVEo",
+          "scope": "The fixed preprint gives the argument in Section 2.1, proof of Lemma 2.1.",
+          "source_statement": "Suppose the vertex weights of a tournament sum to one and are at most $1/L$ for some $L>0$. In the weighted symmetric-difference distance between out-neighborhoods, every ball with nonnegative radius $\\rho$ has weight at most $4\\rho+2/L$."
+        },
+        "dependencies": "Lean finite index types and the pinned Mathlib components named in the file.",
+        "domains": "Vertex sets are finite, and weights and capacities are real-valued. The ordered tournament, capacity, and candidate conditions are those stated at the cited locator.",
+        "evidence": {
+          "audit_sha256": "6490cbe14e55bf76169206f2fd6f562c83392e1026b953669572c2a7b14eb739",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ff8a031a66c475ee94fe494eaa562cb31c76fa479fc59e7d331dcf3638da7acd"
+        },
+        "nonvacuity": "The declaration ranges over the specified finite objects and any compatible data satisfying the numerical hypotheses.",
+        "preparer": "site-publication-17b735d6a0e34579a3e0e6f0f4343c0ece0a8981",
+        "reviewer": "site-review-vhAr6qQiWtGGeqBqLE1zkrB3Itf5HJ6VMXxhqsxDVEo",
+        "source_sha256": "5cb81ef63020585736732b0cbc2415561aaf5b30931cbdee5fcadc817df0c16e",
+        "target_digest": "0e2ae8870b137c95290caf23a2283094ac07d18de24d10a5f11bdd2bcf00e690"
+      },
+      "source": {
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 2.1, Lemma 2.1",
+        "path": "README.md",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition.",
+        "revision": "17b735d6a0e34579a3e0e6f0f4343c0ece0a8981",
+        "sha256": "5cb81ef63020585736732b0cbc2415561aaf5b30931cbdee5fcadc817df0c16e"
+      },
+      "state": "ready",
+      "target_digest": "0e2ae8870b137c95290caf23a2283094ac07d18de24d10a5f11bdd2bcf00e690"
     }
   }
 }
